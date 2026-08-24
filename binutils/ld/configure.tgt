@@ -771,6 +771,9 @@ powerpc-*-haiku*)	targ_emul=elf32ppchaiku
 			;;
 powerpc64-*-haiku*)	targ_emul=elf64ppchaiku
 			;;
+powerpc64le-*-haiku*)	targ_emul=elf64lppchaiku
+			targ_extra_emuls="elf64lppc elf64ppchaiku"
+			;;
 powerpc-*-windiss*)	targ_emul=elf32ppcwindiss
 			;;
 pru*-*-*)		targ_emul=pruelf
