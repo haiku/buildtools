@@ -442,6 +442,7 @@ ALL_64_EMULATION_SOURCES = \
 	eelf64loongarch.c \
 	eelf64lppc.c \
 	eelf64lppc_fbsd.c \
+	eelf64lppchaiku.c \
 	eelf64lriscv.c \
 	eelf64lriscv_lp64.c \
 	eelf64lriscv_lp64f.c \
