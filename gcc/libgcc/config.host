@@ -1220,6 +1220,10 @@ powerpc*-*-freebsd*)
 	  ;;
 	esac
 	;;
+powerpc64le-*-haiku*)
+	tmake_file="$tmake_file rs6000/t-ppccomm rs6000/t-savresfgpr rs6000/t-crtstuff rs6000/t-crtstuff-pic rs6000/t-ppc64-fp rs6000/t-float128"
+	md_unwind_header=rs6000/haiku-unwind.h
+	;;
 powerpc*-*-haiku*)
 	tmake_file="$tmake_file rs6000/t-ppccomm rs6000/t-savresfgpr rs6000/t-crtstuff rs6000/t-crtstuff-pic t-fdpbit"
 	;;

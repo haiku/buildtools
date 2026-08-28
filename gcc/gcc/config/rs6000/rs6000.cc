@@ -28282,7 +28282,8 @@ rs6000_mangle_decl_assembler_name (tree decl, tree id)
     }
 
   /* Map long double built-in functions if long double is IEEE 128-bit.  */
-  if (TARGET_FLOAT128_TYPE && TARGET_IEEEQUAD && TARGET_LONG_DOUBLE_128
+  if (TARGET_IEEE128_LIBM_NAMES
+      && TARGET_FLOAT128_TYPE && TARGET_IEEEQUAD && TARGET_LONG_DOUBLE_128
       && TREE_CODE (decl) == FUNCTION_DECL
       && DECL_IS_UNDECLARED_BUILTIN (decl)
       && DECL_BUILT_IN_CLASS (decl) == BUILT_IN_NORMAL)

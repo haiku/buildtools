@@ -265,6 +265,14 @@ extern const char *host_detect_local_cpu (int argc, const char **argv);
 #define TARGET_FLOAT128_ENABLE_TYPE 0
 #endif
 
+/* Whether calls to the long double built-in functions are redirected to the
+   names glibc provides them under when long double is IEEE 128-bit
+   (__sinieee128 for sinl).  A C library whose only long double is that one
+   has them under their standard names.  */
+#ifndef TARGET_IEEE128_LIBM_NAMES
+#define TARGET_IEEE128_LIBM_NAMES 1
+#endif
+
 /* Return 1 for a symbol ref for a thread-local storage symbol.  */
 #define RS6000_SYMBOL_REF_TLS_P(RTX) \
   (SYMBOL_REF_P (RTX) && SYMBOL_REF_TLS_MODEL (RTX) != 0)
